@@ -2,9 +2,10 @@ using BaGetter;
 using BaGetter.Web;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.Hosting;
+using Microsoft.Extensions.Logging;
 
 var builder = WebApplication.CreateBuilder();
-
+builder.Logging.AddConsole();
 // This will add the BaGetter services and options to the container.
 builder.Services.AddBaGetterWebApplication(bagetter =>
 {

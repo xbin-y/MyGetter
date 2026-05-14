@@ -90,8 +90,6 @@ public class Startup
 
         app.UseForwardedHeaders();
         app.UsePathBase(options.PathBase);
-
-        app.UseStaticFiles();
         app.UseAuthentication();
         app.UseRouting();
         app.UseAuthorization();
@@ -99,7 +97,7 @@ public class Startup
         app.UseCors(ConfigureBaGetterServer.CorsPolicy);
 
         app.UseOperationCancelledMiddleware();
-
+        app.UseStaticFiles();
         app.UseEndpoints(endpoints =>
         {
             var baget = new BaGetterEndpointBuilder();

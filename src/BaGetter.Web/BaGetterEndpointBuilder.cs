@@ -11,7 +11,7 @@ public class BaGetterEndpointBuilder
 {
     public void MapEndpoints(IEndpointRouteBuilder endpoints)
     {
-        endpoints.MapRazorPages();
+        endpoints.MapRazorPages().RequireAuthorization();
 
         MapServiceIndexRoutes(endpoints);
         MapPackagePublishRoutes(endpoints);
